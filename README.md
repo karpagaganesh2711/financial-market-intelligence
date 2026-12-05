@@ -1,3 +1,20 @@
+## 🚀 Live Demo
+
+- **Live Dashboard:** https://financial-market-intelligence-flxbjj2smf8cttrfyeaivl.streamlit.app/
+- **FastAPI Backend:** https://financial-market-intelligence-czy5.onrender.com/
+- **API Documentation:** https://financial-market-intelligence-czy5.onrender.com/docs
+- **GitHub Repository:** https://github.com/karpagaganesh2711/financial-market-intelligence
+
+## 📸 Application Preview
+
+The application provides:
+- Latest stock closing price
+- Predicted market regime
+- Prediction probability distribution
+- Historical stock price visualization
+- Market volatility analysis
+- Portfolio risk analytics
+
 # Financial Market Intelligence & Risk Analytics
 
 An end-to-end Data Science and Machine Learning project for identifying stock market regimes, analysing financial risk, and evaluating regime-based portfolio strategies.

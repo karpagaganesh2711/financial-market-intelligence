@@ -19,13 +19,17 @@ DATA_PATH = (
     / "RELIANCE_NS_advanced_features.csv"
 )
 
-API_URL = "http://127.0.0.1:8000"
+import os
 
-st.set_page_config(
-    page_title="Financial Market Intelligence",
-    page_icon="📈",
-    layout="wide"
-)
+try:
+    API_URL = st.secrets["API_URL"]
+except (KeyError, FileNotFoundError):
+    API_URL = os.getenv(
+        "API_URL",
+        "http://127.0.0.1:8000"
+    )
+
+API_URL = API_URL.rstrip("/")
 
 # --------------------------------------------------
 # CUSTOM HEADER
